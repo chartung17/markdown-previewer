@@ -47,7 +47,7 @@ And here. | Okay. | I think we get it.
 - Even if you use dashes or asterisks.
 * And last but not least, let's not forget embedded images:
 
-![React Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/200px-React-icon.svg.png)`;
+![React Logo](https://chartung17.github.io/markdown-previewer/logo192.png)`;
 
 var markdownText = marked(text);
 
